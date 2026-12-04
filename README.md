@@ -41,3 +41,4 @@ A curated list of roadmaps covering different skills in data science & AI career
 # Large Language Models 
 * [Complete LLM Roadmap: From Beginner to Advanced](https://open.substack.com/pub/youssefh/p/complete-llm-roadmap-from-beginner?r=1sqbmi&utm_campaign=post&utm_medium=web)
 * [My New E-Book: LLM Roadmap from Beginner to Advanced Level](https://open.substack.com/pub/youssefh/p/my-new-e-book-llm-roadmap-from-beginner?r=1sqbmi&utm_campaign=post&utm_medium=web)
+* [Tivrin Open-Source AI/ML Jobs Board & ATS Resume Templates](https://github.com/Tivrin/ats-resume-and-negotiation-templates) — ATS-verified Markdown/LaTeX/Plaintext resume templates, salary negotiation scripts, STAR interview guides, and daily auto-updated [AI/ML Engineering Jobs](https://github.com/Tivrin/ai-ml-engineering-jobs-2026).
